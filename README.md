@@ -60,17 +60,14 @@ gap> UpdatePackage("CubicJordanMatrixAlg");
 
 # Using the package
 
-1. In GAP, load the package with
+In GAP, load the package with
 ```
 gap> LoadPackage("CubicJordanMatrixAlg");
 ```
-2. Initialise the package with
-```
-gap> InitCJMA();
-```
 
 Now you can perform computations with this package.
-For details, see either [`doc/manual.md`](https://github.com/TWiedemann/CubicJordanMatrixAlg/blob/main/doc/manual.md) for a comprehensive description or
+For details, see either the [package documentation](https://twiedemann.github.io/CubicJordanMatrixAlg/)
+for a comprehensive overview or
 simply have a look at the usage examples in (the test file) `tst/test_basic.tst`.
 
 # Verification of the claims in \[DMW\] (Tests)
